@@ -680,16 +680,11 @@ PRODUCT_PACKAGES += \
     libllvm-qcom \
     libmdsprpc \
     libmmosal \
-    libperfconfig \
-    libperfgluelayer \
     libqmi_cci \
     libqmi_common_so \
     libqmi_encdec \
     libqmiservices \
     libqseed3 \
-    libqti-perfd-client \
-    libqti-perfd \
-    libqti-util \
     libqtigef \
     libsdedrm \
     libsdm-color \
